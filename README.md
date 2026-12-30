@@ -21,15 +21,7 @@ A multi-provider voice toolkit for [DeepSeek Harness](https://github.com/deepsee
 | Score singing | MIDI / ABC melody + lyrics → remote voice service (optional) |
 | Jobs | Long tasks run in the background and remain visible in Current Progress |
 
-The UI adds entries below the left-sidebar More button:
-
-~~~text
-More
-Voice
-Cover
-Current Progress
-Remote Service
-~~~
+The UI adds one “语音工作室” button below the left-sidebar More button. It opens a menu for speech, cover, current progress and remote service.
 
 The generation dialogs close immediately after submitting a job. The job keeps running; Current Progress shows stage, percentage, start time, elapsed time, finish time and output path.
 
